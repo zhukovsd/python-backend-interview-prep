@@ -147,6 +147,11 @@ name = "FastAPI"
 category_filepath = "livecoding/tasks/fastapi/_index.md"
 task_path_prefix = "livecoding/tasks/fastapi/"
 
+[[spreadsheet.livecoding_sheet.categories]]
+name = "Брокеры сообщений: RabbitMQ и Apache Kafka"
+category_filepath = "livecoding/tasks/message_brokers/_index.md"
+task_path_prefix = "livecoding/tasks/message_brokers/"
+
 
 [[spreadsheet.main_sheet.work_experience.categories]]
 name = "Общие вопросы"
