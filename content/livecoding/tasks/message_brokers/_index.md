@@ -3,7 +3,7 @@ title = 'Лайфкодинг Брокеры сообщений: RabbitMQ и Apa
 bookToC = false
 +++
 
-# SQL
+# Брокеры сообщений: RabbitMQ и Apache Kafka
 
 ---
 
